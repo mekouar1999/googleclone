@@ -1,0 +1,171 @@
+.rond{
+    height: 4px;
+    width: 4px;
+    background-color: gray;
+    border-radius: 50%;
+            margin-top: 3px;
+            margin-bottom: 3px;
+
+}
+
+.ronds{
+    display: flex;
+        gap: 3px;
+
+}
+
+.rond{
+    display: flex;
+}
+
+.othman img {
+    border-radius: 50%;
+    
+}
+
+.othman{
+    background-color: gray;
+    max-width: max-content;
+    padding: 5px;
+    border-radius: 50%;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar{
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    align-items: center;
+}
+
+.main img{
+    width: 50%;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.inputs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inputs{
+display: flex;
+margin-top: 20px;
+background-color: inherit;
+align-items: center;
+gap: 10px;
+justify-content: space-between;
+width: max-content;
+    padding:  10px;
+    border-radius: 50px;
+    box-shadow: -1px 0px 7px 1px #dad7d7;
+    width: 500px;
+
+}
+
+.enfantgauche{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 1rem;
+}
+
+.enfantgauche span{
+    font-size: 20px;
+}
+
+.mamaninput{
+    display: flex;
+    justify-content: center;
+
+}
+
+.inputs img{
+    width: 15px;
+}
+
+.inputenfant{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+background-color: rgb(241 247 246);
+border-radius: 20px;
+padding: 5px 10px;
+font-size: 12px;
+}
+
+
+.inputs input{
+    border: none;
+}
+
+.enfantdroite{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.enfantdroite img{
+    width: 17px;
+    height: 20px;
+}
+
+.logos img{
+    width: 20px;
+    background-color:rgb(240 240 240);
+    padding: 10px;
+    border-radius: 50%;
+   
+
+
+}
+
+.image:hover{
+    background-color:rgb(242 242 242);
+}
+
+
+.image:hover img{
+   background-color:rgb(216, 213, 213); 
+
+}
+
+
+.logos{
+ display: flex;
+        justify-content: center;
+        gap: 0px;
+        margin-top: 1.5rem;
+                flex-wrap: wrap;
+                align-items: center;
+
+}
+
+.image p{
+    font-size:12px;
+    color: gray;
+}
+
+.image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    border-radius: 3px;
+}
+
+
+
+*{ font-family: sans-serif;}
